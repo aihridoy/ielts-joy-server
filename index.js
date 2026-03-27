@@ -9,6 +9,7 @@ const authRoutes = require("./routes/authRoutes");
 const blogRoutes = require("./routes/blogRoutes");
 const testimonialRoutes = require("./routes/testimonialRoutes");
 const inquiryRoutes = require("./routes/inquiryRoutes");
+const speakingRoutes = require("./routes/speakingRoutes");
 
 // Middleware
 app.use(cors());
@@ -37,6 +38,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/blogs", blogRoutes);
 app.use("/api/testimonials", testimonialRoutes);
 app.use("/api/inquiries", inquiryRoutes);
+app.use("/api/speaking", speakingRoutes);
 
 // 404 handler - Route not found
 app.use((req, res) => {
