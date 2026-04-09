@@ -4,7 +4,7 @@ const testimonialSchema = new mongoose.Schema(
   {
     name: { type: String, required: true, trim: true },
     country: { type: String, required: true, trim: true },
-    feedback: { type: String, required: true, trim: true, maxlength: 500 },
+    feedback: { type: String, required: true, trim: true },
     imageUrl: { type: String, default: "" },
     imagePublicId: { type: String, default: "" },
     status: {
